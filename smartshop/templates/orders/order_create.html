@@ -101,16 +101,16 @@
                     <div class="d-flex justify-content-between mb-2">
                         <div>
                             {{ item.smartphone.name }}<br>
-                            <small class="text-muted">{{ item.quantity }} × {{ item.price }} ₽</small>
+                            <small class="text-muted">{{ item.quantity }} × {{ item.price }} KZT</small>
                         </div>
-                        <div><strong>{{ item.total_price }} ₽</strong></div>
+                        <div><strong>{{ item.total_price }} KZT</strong></div>
                     </div>
                     <hr>
                     {% endfor %}
 
                     <div class="d-flex justify-content-between fs-5">
                         <div><strong>Итого:</strong></div>
-                        <div><strong class="text-primary">{{ cart.get_total_price }} ₽</strong></div>
+                        <div><strong class="text-primary">{{ cart.get_total_price }} KZT</strong></div>
                     </div>
                 </div>
             </div>

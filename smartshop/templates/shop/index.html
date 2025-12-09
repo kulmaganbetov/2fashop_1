@@ -7,7 +7,7 @@
     <!-- Hero Section -->
     <div class="jumbotron bg-light p-5 rounded-3 mb-4">
         <h1 class="display-4">Добро пожаловать в SmartShop!</h1>
-        <p class="lead">Лучшие смартфоны по выгодным ценам. Официальная гарантия. Быстрая доставка по всей России.</p>
+        <p class="lead">Лучшие смартфоны по выгодным ценам. Официальная гарантия. Быстрая доставка по всему Казахстану.</p>
         <hr class="my-4">
         <p>Выбирайте из широкого ассортимента смартфонов ведущих брендов.</p>
         <a class="btn btn-primary btn-lg" href="{% url 'shop:catalog' %}" role="button">
@@ -35,7 +35,7 @@
                     <h5 class="card-title">{{ smartphone.name }}</h5>
                     <p class="card-text text-muted">{{ smartphone.brand }} {{ smartphone.model }}</p>
                     <p class="card-text">
-                        <strong class="text-primary">{{ smartphone.price }} ₽</strong>
+                        <strong class="text-primary">{{ smartphone.price }} KZT</strong>
                     </p>
                     {% if smartphone.in_stock %}
                         <span class="badge bg-success">В наличии</span>
@@ -65,7 +65,7 @@
             <div class="text-center">
                 <i class="fas fa-truck fa-3x text-primary mb-3"></i>
                 <h5>Быстрая доставка</h5>
-                <p>Доставка по всей России</p>
+                <p>Доставка по всему Казахстану</p>
             </div>
         </div>
         <div class="col-md-3">

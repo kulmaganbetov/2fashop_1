@@ -30,7 +30,7 @@
             <h1>{{ smartphone.name }}</h1>
             <p class="text-muted">{{ smartphone.brand }} {{ smartphone.model }}</p>
 
-            <h3 class="text-primary my-3">{{ smartphone.price }} ₽</h3>
+            <h3 class="text-primary my-3">{{ smartphone.price }} KZT</h3>
 
             {% if smartphone.in_stock %}
                 <p class="text-success">
@@ -144,7 +144,7 @@
                 {% endif %}
                 <div class="card-body">
                     <h6 class="card-title">{{ product.name }}</h6>
-                    <p class="card-text"><strong>{{ product.price }} ₽</strong></p>
+                    <p class="card-text"><strong>{{ product.price }} KZT</strong></p>
                     <a href="{% url 'shop:product_detail' product.slug %}" class="btn btn-sm btn-outline-primary w-100">
                         Подробнее
                     </a>

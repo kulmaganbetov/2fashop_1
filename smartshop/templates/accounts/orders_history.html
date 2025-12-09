@@ -36,7 +36,7 @@
                             <span class="badge bg-danger">{{ order.get_status_display }}</span>
                         {% endif %}
                     </td>
-                    <td><strong>{{ order.total_price }} ₽</strong></td>
+                    <td><strong>{{ order.total_price }} KZT</strong></td>
                     <td>
                         <a href="{% url 'orders:order_detail' order.id %}" class="btn btn-sm btn-outline-primary">
                             <i class="fas fa-eye"></i> Просмотр

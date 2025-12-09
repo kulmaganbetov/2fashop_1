@@ -33,7 +33,7 @@
                             </div>
                         </div>
                     </td>
-                    <td>{{ item.price }} ₽</td>
+                    <td>{{ item.price }} KZT</td>
                     <td>
                         <form action="{% url 'orders:cart_add' item.smartphone.id %}" method="post" class="d-inline">
                             {% csrf_token %}
@@ -44,7 +44,7 @@
                             </button>
                         </form>
                     </td>
-                    <td><strong>{{ item.total_price }} ₽</strong></td>
+                    <td><strong>{{ item.total_price }} KZT</strong></td>
                     <td>
                         <form action="{% url 'orders:cart_remove' item.smartphone.id %}" method="post" class="d-inline">
                             {% csrf_token %}
@@ -59,7 +59,7 @@
             <tfoot>
                 <tr class="table-light">
                     <td colspan="3" class="text-end"><strong>Итого:</strong></td>
-                    <td colspan="2"><strong class="fs-4 text-primary">{{ cart.get_total_price }} ₽</strong></td>
+                    <td colspan="2"><strong class="fs-4 text-primary">{{ cart.get_total_price }} KZT</strong></td>
                 </tr>
             </tfoot>
         </table>

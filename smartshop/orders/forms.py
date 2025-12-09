@@ -12,12 +12,12 @@ class OrderCreateForm(forms.ModelForm):
         model = Order
         fields = ['first_name', 'last_name', 'phone', 'email', 'address', 'city', 'postal_code', 'comment']
         widgets = {
-            'first_name': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Иван'}),
-            'last_name': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Иванов'}),
-            'phone': forms.TextInput(attrs={'class': 'form-control', 'placeholder': '+7 (999) 123-45-67'}),
-            'email': forms.EmailInput(attrs={'class': 'form-control', 'placeholder': 'ivan@example.com'}),
+            'first_name': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Арман'}),
+            'last_name': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Арманов'}),
+            'phone': forms.TextInput(attrs={'class': 'form-control', 'placeholder': '+7 (777) 123-45-67'}),
+            'email': forms.EmailInput(attrs={'class': 'form-control', 'placeholder': 'user@example.com'}),
             'address': forms.Textarea(attrs={'class': 'form-control', 'rows': 3, 'placeholder': 'Улица, дом, квартира'}),
-            'city': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Москва'}),
+            'city': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Алматы'}),
             'postal_code': forms.TextInput(attrs={'class': 'form-control', 'placeholder': '123456'}),
             'comment': forms.Textarea(attrs={'class': 'form-control', 'rows': 3, 'placeholder': 'Дополнительные пожелания'}),
         }

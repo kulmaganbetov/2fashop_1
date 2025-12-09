@@ -57,7 +57,7 @@
                     <p class="card-text text-muted">{{ smartphone.brand }} {{ smartphone.model }}</p>
                     <p class="card-text text-truncate">{{ smartphone.description|truncatewords:15 }}</p>
                     <p class="card-text">
-                        <strong class="text-primary fs-4">{{ smartphone.price }} ₽</strong>
+                        <strong class="text-primary fs-4">{{ smartphone.price }} KZT</strong>
                     </p>
                     {% if smartphone.in_stock %}
                         <span class="badge bg-success">В наличии ({{ smartphone.stock }} шт.)</span>
